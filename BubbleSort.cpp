@@ -75,4 +75,5 @@ void Bubbleshort()
 int main()
 {
     input();
+    Bubbleshort();
 }
