@@ -77,4 +77,5 @@ int main()
     input();
     Bubbleshort();
     display();
+    return 0;
 }
