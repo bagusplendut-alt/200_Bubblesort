@@ -71,3 +71,8 @@ void Bubbleshort()
         }
     }
 }
+
+int main()
+{
+    input();
+}
